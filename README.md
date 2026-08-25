@@ -21,9 +21,5 @@ Um servidor caseiro que centraliza armazenamento e serviços locais, sem depende
 - Base para rodar os outros projetos (servidor de IA, bots)
 
 ## Diagrama
-```
-[PLACEHOLDER: cole aqui um print/diagrama da sua topologia de rede]
-```
-
 ---
 Feito por [@sdssyv](https://github.com/sdssyv)
