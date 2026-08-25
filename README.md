@@ -25,8 +25,5 @@ Um servidor caseiro que centraliza armazenamento e serviços locais, sem depende
 [PLACEHOLDER: cole aqui um print/diagrama da sua topologia de rede]
 ```
 
-## Por que importa
-Demonstra operação real de infraestrutura: manutenção, automação e pensamento de sistemas — exatamente o que a vaga de Operações com IA pede.
-
 ---
 Feito por [@sdssyv](https://github.com/sdssyv)
